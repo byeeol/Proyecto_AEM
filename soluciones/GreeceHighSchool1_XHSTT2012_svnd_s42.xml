@@ -1,0 +1,1657 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<HighSchoolTimetableArchive>
+  <SolutionGroups>
+    <SolutionGroup Id="solution_group">
+      <Solution Reference="GreeceHighSchool1_XHSTT2012">
+        <Events>
+          <Event Reference="AGG-C1_AGG1_A,C1_AGG1_K,C2_AGG1_A,C2_AGG1_K">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="C1_AGG1_A"/>
+            <Resource Reference="C1_AGG1_K"/>
+            <Resource Reference="C2_AGG1_A"/>
+            <Resource Reference="C2_AGG1_K"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-C1_AGG2_A,C1_AGG2_K,C2_AGG2_A,C2_AGG2_K">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="C1_AGG2_A"/>
+            <Resource Reference="C1_AGG2_K"/>
+            <Resource Reference="C2_AGG2_A"/>
+            <Resource Reference="C2_AGG2_K"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-C1_AGG1_A,C1_AGG1_K,C2_AGG1_A,C2_AGG1_K_2">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="C1_AGG1_A"/>
+            <Resource Reference="C1_AGG1_K"/>
+            <Resource Reference="C2_AGG1_A"/>
+            <Resource Reference="C2_AGG1_K"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-C1_AGG2_A,C1_AGG2_K,C2_AGG2_A,C2_AGG2_K_2">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="C1_AGG2_A"/>
+            <Resource Reference="C1_AGG2_K"/>
+            <Resource Reference="C2_AGG2_A"/>
+            <Resource Reference="C2_AGG2_K"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-A1_AGG1,A2_AGG1">
+            <Time Reference="Wednesday_3"/>
+            <Resource Reference="A1_AGG1"/>
+            <Resource Reference="A2_AGG1"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-A1_AGG2,A2_AGG2">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="A1_AGG2"/>
+            <Resource Reference="A2_AGG2"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="AGG-B1_AGG1,B2_AGG1">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="B1_AGG1"/>
+            <Resource Reference="B2_AGG1"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-B1_AGG2,B2_AGG2">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="B1_AGG2"/>
+            <Resource Reference="B2_AGG2"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="GYM-C1_AGG2_A,C2_AGG2_A">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="C1_AGG2_A"/>
+            <Resource Reference="C2_AGG2_A"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="GYM-C1_AGG2_K,C2_AGG2_K">
+            <Time Reference="Monday_1"/>
+            <Resource Reference="C1_AGG2_K"/>
+            <Resource Reference="C2_AGG2_K"/>
+            <Resource Reference="T02"/>
+          </Event>
+          <Event Reference="GYM-C1_AGG1_A,C2_AGG1_A">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="C1_AGG1_A"/>
+            <Resource Reference="C2_AGG1_A"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="GYM-C1_AGG1_K,C2_AGG1_K">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="C1_AGG1_K"/>
+            <Resource Reference="C2_AGG1_K"/>
+            <Resource Reference="T02"/>
+          </Event>
+          <Event Reference="AGG-A1_AGG1,A2_AGG1_2">
+            <Time Reference="Wednesday_5"/>
+            <Resource Reference="A1_AGG1"/>
+            <Resource Reference="A2_AGG1"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-A1_AGG1,A2_AGG1_3">
+            <Time Reference="Wednesday_4"/>
+            <Resource Reference="A1_AGG1"/>
+            <Resource Reference="A2_AGG1"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-A1_AGG2,A2_AGG2_2">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="A1_AGG2"/>
+            <Resource Reference="A2_AGG2"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="AGG-A1_AGG2,A2_AGG2_3">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="A1_AGG2"/>
+            <Resource Reference="A2_AGG2"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="AGG-B1_AGG1,B2_AGG1_2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="B1_AGG1"/>
+            <Resource Reference="B2_AGG1"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-B1_AGG2,B2_AGG2_2">
+            <Time Reference="Monday_1"/>
+            <Resource Reference="B1_AGG2"/>
+            <Resource Reference="B2_AGG2"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="GYM-C1_AGG2_A,C2_AGG2_A_2">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="C1_AGG2_A"/>
+            <Resource Reference="C2_AGG2_A"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="GYM-C1_AGG2_K,C2_AGG2_K_2">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="C1_AGG2_K"/>
+            <Resource Reference="C2_AGG2_K"/>
+            <Resource Reference="T02"/>
+          </Event>
+          <Event Reference="GYM-C1_AGG1_A,C2_AGG1_A_2">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="C1_AGG1_A"/>
+            <Resource Reference="C2_AGG1_A"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="GYM-C1_AGG1_K,C2_AGG1_K_2">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="C1_AGG1_K"/>
+            <Resource Reference="C2_AGG1_K"/>
+            <Resource Reference="T02"/>
+          </Event>
+          <Event Reference="GAL-A1_GAL">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="A1_GAL"/>
+            <Resource Reference="T01"/>
+          </Event>
+          <Event Reference="GER-A1_GER">
+            <Time Reference="Monday_1"/>
+            <Resource Reference="A1_GER"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="GAL-A2_GAL">
+            <Time Reference="Monday_1"/>
+            <Resource Reference="A2_GAL"/>
+            <Resource Reference="T01"/>
+          </Event>
+          <Event Reference="GER-A2_GER">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="A2_GER"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="GAL-B1_GAL">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="B1_GAL"/>
+            <Resource Reference="T01"/>
+          </Event>
+          <Event Reference="GER-B1_GER">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="B1_GER"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="GAL-B2_GAL">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="B2_GAL"/>
+            <Resource Reference="T01"/>
+          </Event>
+          <Event Reference="GER-B2_GER">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="B2_GER"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="AGG-A3_AGG1">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="A3_AGG1"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-A3_AGG2">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="A3_AGG2"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="AGG-B3_AGG1">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="B3_AGG1"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-B3_AGG2">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="B3_AGG2"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="AGG-C3_AGG1">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="C3_AGG1"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-C3_AGG2">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="C3_AGG2"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="GYM-A1_GYM1">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="A1_GYM1"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="GYM-A1_GYM2">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="A1_GYM2"/>
+            <Resource Reference="T09"/>
+          </Event>
+          <Event Reference="GYM-A2_GYM1">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="A2_GYM1"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="GYM-A2_GYM2">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="A2_GYM2"/>
+            <Resource Reference="T09"/>
+          </Event>
+          <Event Reference="GYM-A3_GYM1">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="A3_GYM1"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="GYM-A3_GYM2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="A3_GYM2"/>
+            <Resource Reference="T09"/>
+          </Event>
+          <Event Reference="GYM-B2_GYM1">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="B2_GYM1"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="GYM-B2_GYM2">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="B2_GYM2"/>
+            <Resource Reference="T09"/>
+          </Event>
+          <Event Reference="GYM-B1_GYM1">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="B1_GYM1"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="GYM-B1_GYM2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="B1_GYM2"/>
+            <Resource Reference="T02"/>
+          </Event>
+          <Event Reference="GYM-B3_GYM1">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="B3_GYM1"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="GYM-B3_GYM2">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="B3_GYM2"/>
+            <Resource Reference="T02"/>
+          </Event>
+          <Event Reference="GYM-C3_GYM1">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="C3_GYM1"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="GYM-C3_GYM2">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="C3_GYM2"/>
+            <Resource Reference="T02"/>
+          </Event>
+          <Event Reference="PLI-A1_PT1">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="A1_PT1"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="TEC-A1_PT2">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="A1_PT2"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="TEC-A1_PT1">
+            <Time Reference="Monday_1"/>
+            <Resource Reference="A1_PT1"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="PLI-A1_PT2">
+            <Time Reference="Monday_1"/>
+            <Resource Reference="A1_PT2"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="PLI-A2_PT1">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="A2_PT1"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="TEC-A2_PT2">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="A2_PT2"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="TEC-A2_PT1">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="A2_PT1"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="PLI-A2_PT2">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="A2_PT2"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="PLI-A3_PT1">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="A3_PT1"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="TEC-A3_PT2">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="A3_PT2"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="TEC-A3_PT1">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="A3_PT1"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="PLI-A3_PT2">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="A3_PT2"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="PLI-B1_PT1">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="B1_PT1"/>
+            <Resource Reference="T04"/>
+          </Event>
+          <Event Reference="TEC-B1_PT2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="B1_PT2"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="TEC-B1_PT1">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="B1_PT1"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="PLI-B1_PT2">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="B1_PT2"/>
+            <Resource Reference="T04"/>
+          </Event>
+          <Event Reference="PLI-B2_PT1">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="B2_PT1"/>
+            <Resource Reference="T04"/>
+          </Event>
+          <Event Reference="TEC-B2_PT2">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="B2_PT2"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="TEC-B2_PT1">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="B2_PT1"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="PLI-B2_PT2">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="B2_PT2"/>
+            <Resource Reference="T04"/>
+          </Event>
+          <Event Reference="PLI-B3_PT1">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="B3_PT1"/>
+            <Resource Reference="T04"/>
+          </Event>
+          <Event Reference="TEC-B3_PT2">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="B3_PT2"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="TEC-B3_PT1">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="B3_PT1"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="PLI-B3_PT2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="B3_PT2"/>
+            <Resource Reference="T04"/>
+          </Event>
+          <Event Reference="PLI-C1_PS1">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="C1_PS1"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="SEP-C1_PS2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="C1_PS2"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="SEP-C1_PS1">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="C1_PS1"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="PLI-C1_PS2">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="C1_PS2"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="PLI-C2_PS1">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="C2_PS1"/>
+            <Resource Reference="T04"/>
+          </Event>
+          <Event Reference="SEP-C2_PS2">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="C2_PS2"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="SEP-C2_PS1">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="C2_PS1"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="PLI-C2_PS2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="C2_PS2"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="PLI-C3_PS1">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="C3_PS1"/>
+            <Resource Reference="T04"/>
+          </Event>
+          <Event Reference="SEP-C3_PS2">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="C3_PS2"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="SEP-C3_PS1">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="C3_PS1"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="PLI-C3_PS2">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="C3_PS2"/>
+            <Resource Reference="T04"/>
+          </Event>
+          <Event Reference="GAL-A1_GAL_2">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="A1_GAL"/>
+            <Resource Reference="T01"/>
+          </Event>
+          <Event Reference="GER-A1_GER_2">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="A1_GER"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="GAL-A2_GAL_2">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="A2_GAL"/>
+            <Resource Reference="T01"/>
+          </Event>
+          <Event Reference="GER-A2_GER_2">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="A2_GER"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="GAL-B1_GAL_2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="B1_GAL"/>
+            <Resource Reference="T01"/>
+          </Event>
+          <Event Reference="GER-B1_GER_2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="B1_GER"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="GAL-B2_GAL_2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="B2_GAL"/>
+            <Resource Reference="T01"/>
+          </Event>
+          <Event Reference="GER-B2_GER_2">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="B2_GER"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="AGG-A3_AGG1_2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="A3_AGG1"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-A3_AGG1_3">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="A3_AGG1"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-A3_AGG2_2">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="A3_AGG2"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="AGG-A3_AGG2_3">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="A3_AGG2"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="AGG-B3_AGG1_2">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="B3_AGG1"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-B3_AGG2_2">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="B3_AGG2"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="AGG-C3_AGG1_2">
+            <Time Reference="Wednesday_2"/>
+            <Resource Reference="C3_AGG1"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="AGG-C3_AGG2_2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="C3_AGG2"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="GYM-A1_GYM1_2">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="A1_GYM1"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="GYM-A1_GYM1_3">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="A1_GYM1"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="GYM-A1_GYM2_2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="A1_GYM2"/>
+            <Resource Reference="T09"/>
+          </Event>
+          <Event Reference="GYM-A1_GYM2_3">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="A1_GYM2"/>
+            <Resource Reference="T09"/>
+          </Event>
+          <Event Reference="GYM-A2_GYM1_2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="A2_GYM1"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="GYM-A2_GYM1_3">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="A2_GYM1"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="GYM-A2_GYM2_2">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="A2_GYM2"/>
+            <Resource Reference="T09"/>
+          </Event>
+          <Event Reference="GYM-A2_GYM2_3">
+            <Time Reference="Wednesday_2"/>
+            <Resource Reference="A2_GYM2"/>
+            <Resource Reference="T09"/>
+          </Event>
+          <Event Reference="GYM-A3_GYM1_2">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="A3_GYM1"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="GYM-A3_GYM1_3">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="A3_GYM1"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="GYM-A3_GYM2_2">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="A3_GYM2"/>
+            <Resource Reference="T09"/>
+          </Event>
+          <Event Reference="GYM-A3_GYM2_3">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="A3_GYM2"/>
+            <Resource Reference="T09"/>
+          </Event>
+          <Event Reference="GYM-B2_GYM1_2">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="B2_GYM1"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="GYM-B2_GYM1_3">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="B2_GYM1"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="GYM-B2_GYM2_2">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="B2_GYM2"/>
+            <Resource Reference="T09"/>
+          </Event>
+          <Event Reference="GYM-B2_GYM2_3">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="B2_GYM2"/>
+            <Resource Reference="T09"/>
+          </Event>
+          <Event Reference="GYM-B1_GYM1_2">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="B1_GYM1"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="GYM-B1_GYM1_3">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="B1_GYM1"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="GYM-B1_GYM2_2">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="B1_GYM2"/>
+            <Resource Reference="T02"/>
+          </Event>
+          <Event Reference="GYM-B1_GYM2_3">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="B1_GYM2"/>
+            <Resource Reference="T02"/>
+          </Event>
+          <Event Reference="GYM-B3_GYM1_2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="B3_GYM1"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="GYM-B3_GYM1_3">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="B3_GYM1"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="GYM-B3_GYM2_2">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="B3_GYM2"/>
+            <Resource Reference="T02"/>
+          </Event>
+          <Event Reference="GYM-B3_GYM2_3">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="B3_GYM2"/>
+            <Resource Reference="T02"/>
+          </Event>
+          <Event Reference="GYM-C3_GYM1_2">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="C3_GYM1"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="GYM-C3_GYM2_2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="C3_GYM2"/>
+            <Resource Reference="T02"/>
+          </Event>
+          <Event Reference="THR-A1">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-A2">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-A3">
+            <Time Reference="Monday_1"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-B1">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-B2">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-B3">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-C1">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-C2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-C3">
+            <Time Reference="Wednesday_2"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="EL1-A1">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="EL1-A2">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="EL1-A3">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="EL2-A1">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="EL2-A2">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="EL2-A3">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="EL1-B1">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="EL1-B2">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="T29"/>
+          </Event>
+          <Event Reference="EL1-B3">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T29"/>
+          </Event>
+          <Event Reference="EL2-B1">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="EL2-B2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="EL2-B3">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T29"/>
+          </Event>
+          <Event Reference="EL1-C1">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="EL1-C2">
+            <Time Reference="Wednesday_3"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="EL1-C3">
+            <Time Reference="Wednesday_2"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="EL2-C1">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="EL2-C2">
+            <Time Reference="Wednesday_2"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="EL2-C3">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="AE1-A1">
+            <Time Reference="Wednesday_3"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="AE1-A2">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="AE1-A3">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="AE2-A1">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="AE2-A2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="AE2-A3">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="AE1-B1">
+            <Time Reference="Wednesday_2"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="AE1-B2">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="AE1-B3">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="AE2-B1">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="AE2-B2">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="AE2-B3">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="AE1-C1">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="AE1-C2">
+            <Time Reference="Wednesday_3"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="AE1-C3">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="AE2-C1">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="AE2-C2">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="AE2-C3">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="MAT-A1">
+            <Time Reference="Monday_1"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-A2">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-A3">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-B1">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="MAT-B2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="MAT-B3">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-C1">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="MAT-C2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="MAT-C3">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="PHY-B1">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T07"/>
+          </Event>
+          <Event Reference="PHY-B2">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T07"/>
+          </Event>
+          <Event Reference="PHY-B3">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="T07"/>
+          </Event>
+          <Event Reference="PHY-C1">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="T07"/>
+          </Event>
+          <Event Reference="PHY-C2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T07"/>
+          </Event>
+          <Event Reference="PHY-C3">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T07"/>
+          </Event>
+          <Event Reference="GEO-A1">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="GEO-A2">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="GEO-A3">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="GEO-B1">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="GEO-B2">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="GEO-B3">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="CHE-B1">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="CHE-B2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="CHE-B3">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="CHE-C1">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="CHE-C2">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="CHE-C3">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="BIO-A1">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="BIO-A2">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="BIO-A3">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="BIO-C1">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="BIO-C2">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="BIO-C3">
+            <Time Reference="Wednesday_2"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="GAL-C1">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T01"/>
+          </Event>
+          <Event Reference="GER-A3">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="GER-B3">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="GER-C2">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="GER-C3">
+            <Time Reference="Wednesday_4"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="IST-A1">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="IST-A2">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="IST-A3">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="IST-B1">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="IST-B2">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T01"/>
+          </Event>
+          <Event Reference="IST-B3">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="T01"/>
+          </Event>
+          <Event Reference="IST-C1">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="IST-C2">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="IST-C3">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="MOU-A1">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="MOU-A2">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="MOU-A3">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="MOU-B1">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="MOU-B2">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="MOU-B3">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="MOU-C1">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="MOU-C2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="MOU-C3">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="KPA-C1">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="KPA-C2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="KPA-C3">
+            <Time Reference="Wednesday_2"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="OIK-A1">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="OIK-A2">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="OIK-A3">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="OIK-B1">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="OIK-B2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="OIK-B3">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="KAL-A1">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T06"/>
+          </Event>
+          <Event Reference="KAL-A2">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T06"/>
+          </Event>
+          <Event Reference="KAL-A3">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T06"/>
+          </Event>
+          <Event Reference="KAL-B1">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T06"/>
+          </Event>
+          <Event Reference="KAL-B2">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T06"/>
+          </Event>
+          <Event Reference="KAL-B3">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T06"/>
+          </Event>
+          <Event Reference="KAL-C1">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T06"/>
+          </Event>
+          <Event Reference="KAL-C2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T06"/>
+          </Event>
+          <Event Reference="KAL-C3">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T06"/>
+          </Event>
+          <Event Reference="THR-A1_2">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-A2_2">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-A3_2">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-B1_2">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-B2_2">
+            <Time Reference="Wednesday_4"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-B3_2">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-C1_2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-C2_2">
+            <Time Reference="Wednesday_3"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="THR-C3_2">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="EL1-A1_2">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="EL1-A1_3">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="EL1-A2_2">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="EL1-A2_3">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="EL1-A3_2">
+            <Time Reference="Wednesday_2"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="EL1-A3_3">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="EL2-A1_2">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="EL2-A2_2">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="EL2-A3_2">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="EL1-B1_2">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="EL1-B2_2">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T29"/>
+          </Event>
+          <Event Reference="EL1-B3_2">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="T29"/>
+          </Event>
+          <Event Reference="EL2-B1_2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="EL2-B2_2">
+            <Time Reference="Monday_1"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="EL2-B3_2">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T29"/>
+          </Event>
+          <Event Reference="EL1-C1_2">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="EL1-C2_2">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="EL1-C3_2">
+            <Time Reference="Wednesday_4"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="EL2-C1_2">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="EL2-C2_2">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="EL2-C3_2">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="AE1-A1_2">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="AE1-A1_3">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="AE1-A2_2">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="AE1-A2_3">
+            <Time Reference="Wednesday_2"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="AE1-A3_2">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="AE1-A3_3">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="AE2-A1_2">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="AE2-A2_2">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T08"/>
+          </Event>
+          <Event Reference="AE2-A3_2">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="AE1-B1_2">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="AE1-B1_3">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="AE1-B2_2">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="AE1-B2_3">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="AE1-B3_2">
+            <Time Reference="Tuesday_2"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="AE1-B3_3">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="AE2-B1_2">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="AE2-B2_2">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T05"/>
+          </Event>
+          <Event Reference="AE2-B3_2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="AE1-C1_2">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="AE1-C1_3">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="AE1-C2_2">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="AE1-C2_3">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="AE1-C3_2">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="AE1-C3_3">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="AE2-C1_2">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="AE2-C2_2">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="AE2-C3_2">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="MAT-A1_2">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-A1_3">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-A1_4">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-A2_2">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-A2_3">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-A2_4">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-A3_2">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-A3_3">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-A3_4">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-B1_2">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="MAT-B1_3">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="MAT-B1_4">
+            <Time Reference="Wednesday_4"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="MAT-B2_2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="MAT-B2_3">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="MAT-B2_4">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="MAT-B3_2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-B3_3">
+            <Time Reference="Wednesday_2"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-B3_4">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="MAT-C1_2">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="MAT-C1_3">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="MAT-C1_4">
+            <Time Reference="Tuesday_7"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="MAT-C2_2">
+            <Time Reference="Wednesday_2"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="MAT-C2_3">
+            <Time Reference="Wednesday_3"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="MAT-C2_4">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="MAT-C3_2">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="MAT-C3_3">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="MAT-C3_4">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="PHY-B1_2">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T07"/>
+          </Event>
+          <Event Reference="PHY-B2_2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T07"/>
+          </Event>
+          <Event Reference="PHY-B3_2">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="T07"/>
+          </Event>
+          <Event Reference="PHY-C1_2">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T07"/>
+          </Event>
+          <Event Reference="PHY-C2_2">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T07"/>
+          </Event>
+          <Event Reference="PHY-C3_2">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T07"/>
+          </Event>
+          <Event Reference="GEO-A1_2">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="GEO-A2_2">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="GEO-A3_2">
+            <Time Reference="Wednesday_2"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="GEO-B1_2">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="GEO-B2_2">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="GEO-B3_2">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="BIO-A1_2">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="BIO-A2_2">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="BIO-A3_2">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="BIO-C1_2">
+            <Time Reference="Monday_6"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="BIO-C2_2">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="BIO-C3_2">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="GAL-C1_2">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T01"/>
+          </Event>
+          <Event Reference="GER-A3_2">
+            <Time Reference="Tuesday_3"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="GER-B3_2">
+            <Time Reference="Wednesday_3"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="GER-C2_2">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="GER-C3_2">
+            <Time Reference="Wednesday_2"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="IST-A1_2">
+            <Time Reference="Monday_4"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="IST-A2_2">
+            <Time Reference="Monday_7"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="IST-A3_2">
+            <Time Reference="Monday_3"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="IST-B1_2">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="T03"/>
+          </Event>
+          <Event Reference="IST-B2_2">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T01"/>
+          </Event>
+          <Event Reference="IST-B3_2">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T01"/>
+          </Event>
+          <Event Reference="IST-C1_2">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="IST-C1_3">
+            <Time Reference="Wednesday_1"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="IST-C2_2">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="IST-C2_3">
+            <Time Reference="Tuesday_1"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="IST-C3_2">
+            <Time Reference="Monday_2"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="IST-C3_3">
+            <Time Reference="Wednesday_3"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="KPA-C1_2">
+            <Time Reference="Tuesday_6"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="KPA-C2_2">
+            <Time Reference="Wednesday_4"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="KPA-C3_2">
+            <Time Reference="Monday_1"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="OIK-B1_2">
+            <Time Reference="Monday_5"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="OIK-B2_2">
+            <Time Reference="Tuesday_4"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="OIK-B3_2">
+            <Time Reference="Tuesday_5"/>
+            <Resource Reference="T15"/>
+          </Event>
+        </Events>
+      </Solution>
+    </SolutionGroup>
+  </SolutionGroups>
+</HighSchoolTimetableArchive>

@@ -1,0 +1,17 @@
+{
+  "instancia": "datos/BrazilInstance1_XHSTT2012.xml",
+  "algoritmo": "rvns",
+  "semilla": 42,
+  "tiempo_max": 300.0,
+  "alpha": null,
+  "inf_final": 0.0,
+  "qual_final": 2.0,
+  "tiempo_total": 300.0137240886688,
+  "historial": [
+    [
+      0.0,
+      0.0,
+      2.0
+    ]
+  ]
+}

@@ -1,0 +1,210 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<HighSchoolTimetableArchive>
+  <SolutionGroups>
+    <SolutionGroup Id="solution_group">
+      <Solution Reference="ItalyInstance1_XHSTT2012A">
+        <Events>
+          <Event Reference="RE-3A">
+            <Time Reference="Mon_1"/>
+            <Resource Reference="3A"/>
+            <Resource Reference="Gialli"/>
+          </Event>
+          <Event Reference="GI-4A">
+            <Time Reference="Tue_5"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="Scarlatti"/>
+            <Resource Reference="Ocra"/>
+          </Event>
+          <Event Reference="IN-4A1">
+            <Time Reference="Mon_6"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="Verdi"/>
+            <Resource Reference="Arancioni"/>
+          </Event>
+          <Event Reference="DI-3A">
+            <Time Reference="Mon_2"/>
+            <Resource Reference="3A"/>
+            <Resource Reference="Marroni"/>
+          </Event>
+          <Event Reference="FR-3A">
+            <Time Reference="Mon_5"/>
+            <Resource Reference="3A"/>
+            <Resource Reference="Arancioni"/>
+          </Event>
+          <Event Reference="GI-3A">
+            <Time Reference="Tue_3"/>
+            <Resource Reference="3A"/>
+            <Resource Reference="Ocra"/>
+          </Event>
+          <Event Reference="IN-3A">
+            <Time Reference="Tue_2"/>
+            <Resource Reference="3A"/>
+            <Resource Reference="Verdi"/>
+          </Event>
+          <Event Reference="IT-3A">
+            <Time Reference="Tue_4"/>
+            <Resource Reference="3A"/>
+            <Resource Reference="Celesti"/>
+          </Event>
+          <Event Reference="MA-3A">
+            <Time Reference="Tue_1"/>
+            <Resource Reference="3A"/>
+            <Resource Reference="Azzurri"/>
+          </Event>
+          <Event Reference="RA-3A">
+            <Time Reference="Mon_4"/>
+            <Resource Reference="3A"/>
+            <Resource Reference="Grigi"/>
+          </Event>
+          <Event Reference="SC-3A">
+            <Time Reference="Tue_5"/>
+            <Resource Reference="3A"/>
+            <Resource Reference="Bianchi"/>
+          </Event>
+          <Event Reference="TE-3A">
+            <Time Reference="Mon_6"/>
+            <Resource Reference="3A"/>
+            <Resource Reference="Neri"/>
+          </Event>
+          <Event Reference="DI-4A">
+            <Time Reference="Mon_3"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="Marroni"/>
+          </Event>
+          <Event Reference="IN-4A">
+            <Time Reference="Tue_1"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="Verdi"/>
+          </Event>
+          <Event Reference="IT-4A">
+            <Time Reference="Mon_5"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="Viola"/>
+          </Event>
+          <Event Reference="MA-4A">
+            <Time Reference="Tue_3"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="Azzurri"/>
+          </Event>
+          <Event Reference="RA-4A">
+            <Time Reference="Mon_2"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="Grigi"/>
+          </Event>
+          <Event Reference="RE-4A">
+            <Time Reference="Mon_4"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="Gialli"/>
+          </Event>
+          <Event Reference="SC-4A">
+            <Time Reference="Tue_4"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="Bianchi"/>
+          </Event>
+          <Event Reference="TE-4A">
+            <Time Reference="Tue_2"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="Neri"/>
+          </Event>
+          <Event Reference="GI-5A">
+            <Time Reference="Tue_5"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="Rossi"/>
+          </Event>
+          <Event Reference="DI-5A">
+            <Time Reference="Mon_4"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="Marroni"/>
+          </Event>
+          <Event Reference="IN-5A">
+            <Time Reference="Tue_4"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="Verdi"/>
+          </Event>
+          <Event Reference="IT-5A">
+            <Time Reference="Mon_3"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="Viola"/>
+          </Event>
+          <Event Reference="MA-5A">
+            <Time Reference="Tue_2"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="Azzurri"/>
+          </Event>
+          <Event Reference="RA-5A">
+            <Time Reference="Mon_5"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="Grigi"/>
+          </Event>
+          <Event Reference="RE-5A">
+            <Time Reference="Mon_2"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="Gialli"/>
+          </Event>
+          <Event Reference="SC-5A">
+            <Time Reference="Tue_3"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="Bianchi"/>
+          </Event>
+          <Event Reference="TE-5A">
+            <Time Reference="Tue_1"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="Neri"/>
+          </Event>
+          <Event Reference="Ros-DD">
+            <Time Reference="Tue_6"/>
+            <Resource Reference="Rossi"/>
+          </Event>
+          <Event Reference="Bia-DD">
+            <Time Reference="Tue_6"/>
+            <Resource Reference="Bianchi"/>
+          </Event>
+          <Event Reference="Ner-DD">
+            <Time Reference="Tue_3"/>
+            <Resource Reference="Neri"/>
+          </Event>
+          <Event Reference="Ver-DD">
+            <Time Reference="Tue_3"/>
+            <Resource Reference="Verdi"/>
+          </Event>
+          <Event Reference="Mar-DD">
+            <Time Reference="Mon_1"/>
+            <Resource Reference="Marroni"/>
+          </Event>
+          <Event Reference="Gia-DD">
+            <Time Reference="Mon_3"/>
+            <Resource Reference="Gialli"/>
+          </Event>
+          <Event Reference="Azz-DD">
+            <Time Reference="Tue_4"/>
+            <Resource Reference="Azzurri"/>
+          </Event>
+          <Event Reference="Cel-DD">
+            <Time Reference="Tue_5"/>
+            <Resource Reference="Celesti"/>
+          </Event>
+          <Event Reference="Vio-DD">
+            <Time Reference="Mon_4"/>
+            <Resource Reference="Viola"/>
+          </Event>
+          <Event Reference="Ara-DD">
+            <Time Reference="Mon_4"/>
+            <Resource Reference="Arancioni"/>
+          </Event>
+          <Event Reference="Ocr-DD">
+            <Time Reference="Tue_4"/>
+            <Resource Reference="Ocra"/>
+          </Event>
+          <Event Reference="Gri-DD">
+            <Time Reference="Mon_3"/>
+            <Resource Reference="Grigi"/>
+          </Event>
+          <Event Reference="Sca-DD">
+            <Time Reference="Tue_4"/>
+            <Resource Reference="Scarlatti"/>
+          </Event>
+        </Events>
+      </Solution>
+    </SolutionGroup>
+  </SolutionGroups>
+</HighSchoolTimetableArchive>

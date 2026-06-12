@@ -1,0 +1,936 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<HighSchoolTimetableArchive>
+  <SolutionGroups>
+    <SolutionGroup Id="solution_group">
+      <Solution Reference="Lewitt2009_XHSTT2011">
+        <Events>
+          <Event Reference="Event26">
+            <Time Reference="Mon_G12_2"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="AM"/>
+            <Resource Reference="Gym"/>
+          </Event>
+          <Event Reference="Event30">
+            <Time Reference="Mon_G12_1"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="KS"/>
+            <Resource Reference="Tlab"/>
+          </Event>
+          <Event Reference="Event43">
+            <Time Reference="Mon_G12_1"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="KN"/>
+            <Resource Reference="Gym"/>
+          </Event>
+          <Event Reference="Event47">
+            <Time Reference="Mon_G12_2"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="KS"/>
+            <Resource Reference="Tlab"/>
+          </Event>
+          <Event Reference="Event59">
+            <Time Reference="Mon_G12_7"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="NFM"/>
+            <Resource Reference="Gym"/>
+          </Event>
+          <Event Reference="Event63">
+            <Time Reference="Mon_G12_9"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="DN"/>
+            <Resource Reference="Tlab"/>
+          </Event>
+          <Event Reference="Event76">
+            <Time Reference="Mon_G12_6"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="VP"/>
+            <Resource Reference="Gym"/>
+          </Event>
+          <Event Reference="Event80">
+            <Time Reference="Mon_G12_7"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="DN"/>
+            <Resource Reference="Tlab"/>
+          </Event>
+          <Event Reference="Event93">
+            <Time Reference="Mon_G12_5"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="AD"/>
+            <Resource Reference="Gym"/>
+          </Event>
+          <Event Reference="Event97">
+            <Time Reference="Mon_G12_6"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="DN"/>
+            <Resource Reference="Tlab"/>
+          </Event>
+          <Event Reference="Event110">
+            <Time Reference="Mon_G12_3"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="SN"/>
+            <Resource Reference="Gym"/>
+          </Event>
+          <Event Reference="Event114">
+            <Time Reference="Tues_G12_1"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="NFM"/>
+            <Resource Reference="Tlab"/>
+          </Event>
+          <Event Reference="Event127">
+            <Time Reference="Mon_G12_4"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="AD"/>
+            <Resource Reference="Gym"/>
+          </Event>
+          <Event Reference="Event131">
+            <Time Reference="Mon_G12_8"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="DN"/>
+            <Resource Reference="Tlab"/>
+          </Event>
+          <Event Reference="Event144">
+            <Time Reference="Mon_G12_8"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="YM"/>
+            <Resource Reference="Gym"/>
+          </Event>
+          <Event Reference="Event148">
+            <Time Reference="Mon_G12_5"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="KS"/>
+            <Resource Reference="Tlab"/>
+          </Event>
+          <Event Reference="Event161">
+            <Time Reference="Mon_G12_9"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="YM"/>
+            <Resource Reference="Gym"/>
+          </Event>
+          <Event Reference="Event165">
+            <Time Reference="Mon_G12_4"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="KS"/>
+            <Resource Reference="Tlab"/>
+          </Event>
+          <Event Reference="Event1">
+            <Time Reference="Mon_G12_2"/>
+            <Resource Reference="1A"/>
+            <Resource Reference="KN"/>
+          </Event>
+          <Event Reference="Event2">
+            <Time Reference="Mon_G12_5"/>
+            <Resource Reference="1B"/>
+            <Resource Reference="VP"/>
+          </Event>
+          <Event Reference="Event3">
+            <Time Reference="Mon_G12_1"/>
+            <Resource Reference="1C"/>
+            <Resource Reference="AM"/>
+          </Event>
+          <Event Reference="Event4">
+            <Time Reference="Mon_G12_7"/>
+            <Resource Reference="2A"/>
+            <Resource Reference="NDG"/>
+          </Event>
+          <Event Reference="Event5">
+            <Time Reference="Mon_G12_7"/>
+            <Resource Reference="2B"/>
+            <Resource Reference="SN"/>
+          </Event>
+          <Event Reference="Event6">
+            <Time Reference="Mon_G12_4"/>
+            <Resource Reference="3A"/>
+            <Resource Reference="NH"/>
+          </Event>
+          <Event Reference="Event7">
+            <Time Reference="Mon_G12_6"/>
+            <Resource Reference="3A"/>
+            <Resource Reference="HPB"/>
+          </Event>
+          <Event Reference="Event8">
+            <Time Reference="Mon_G12_3"/>
+            <Resource Reference="3A"/>
+            <Resource Reference="AM"/>
+          </Event>
+          <Event Reference="Event9">
+            <Time Reference="Mon_G12_6"/>
+            <Resource Reference="3B"/>
+            <Resource Reference="NH"/>
+          </Event>
+          <Event Reference="Event10">
+            <Time Reference="Mon_G12_1"/>
+            <Resource Reference="3B"/>
+            <Resource Reference="RM"/>
+          </Event>
+          <Event Reference="Event11">
+            <Time Reference="Mon_G12_4"/>
+            <Resource Reference="3B"/>
+            <Resource Reference="KN"/>
+          </Event>
+          <Event Reference="Event12">
+            <Time Reference="Mon_G12_5"/>
+            <Resource Reference="3B"/>
+            <Resource Reference="NH"/>
+          </Event>
+          <Event Reference="Event13">
+            <Time Reference="Mon_G12_2"/>
+            <Resource Reference="3B"/>
+            <Resource Reference="VP"/>
+          </Event>
+          <Event Reference="Event14">
+            <Time Reference="Mon_G12_8"/>
+            <Resource Reference="3B"/>
+            <Resource Reference="NDG"/>
+          </Event>
+          <Event Reference="Event15">
+            <Time Reference="Mon_G12_7"/>
+            <Resource Reference="3B"/>
+            <Resource Reference="HPB"/>
+          </Event>
+          <Event Reference="Event16">
+            <Time Reference="Mon_G12_8"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="SB"/>
+          </Event>
+          <Event Reference="Event17">
+            <Time Reference="Tues_G12_9"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event18">
+            <Time Reference="Mon_G12_6"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event19">
+            <Time Reference="Tues_G12_1"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event20">
+            <Time Reference="Tues_G12_5"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="US"/>
+          </Event>
+          <Event Reference="Event21">
+            <Time Reference="Mon_G12_7"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="KND"/>
+          </Event>
+          <Event Reference="Event22">
+            <Time Reference="Mon_G12_9"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="NDG"/>
+          </Event>
+          <Event Reference="Event23">
+            <Time Reference="Tues_G12_6"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="US"/>
+          </Event>
+          <Event Reference="Event24">
+            <Time Reference="Tues_G12_2"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="US"/>
+          </Event>
+          <Event Reference="Event25">
+            <Time Reference="Tues_G12_3"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="US"/>
+          </Event>
+          <Event Reference="Event27">
+            <Time Reference="Mon_G12_3"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event28">
+            <Time Reference="Mon_G12_5"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event29">
+            <Time Reference="Tues_G12_4"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event31">
+            <Time Reference="Wed_G12_3"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event32">
+            <Time Reference="Wed_G12_5"/>
+            <Resource Reference="4A"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event33">
+            <Time Reference="Tues_G12_2"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="SB"/>
+          </Event>
+          <Event Reference="Event34">
+            <Time Reference="Mon_G12_8"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event35">
+            <Time Reference="Mon_G12_4"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event36">
+            <Time Reference="Tues_G12_6"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event37">
+            <Time Reference="Tues_G12_7"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="US"/>
+          </Event>
+          <Event Reference="Event38">
+            <Time Reference="Mon_G12_6"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="KND"/>
+          </Event>
+          <Event Reference="Event39">
+            <Time Reference="Tues_G12_4"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="US"/>
+          </Event>
+          <Event Reference="Event40">
+            <Time Reference="Tues_G12_8"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="US"/>
+          </Event>
+          <Event Reference="Event41">
+            <Time Reference="Tues_G12_1"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="US"/>
+          </Event>
+          <Event Reference="Event42">
+            <Time Reference="Mon_G12_9"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="US"/>
+          </Event>
+          <Event Reference="Event44">
+            <Time Reference="Mon_G12_7"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event45">
+            <Time Reference="Tues_G12_3"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event46">
+            <Time Reference="Mon_G12_3"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event48">
+            <Time Reference="Tues_G12_5"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event49">
+            <Time Reference="Wed_G12_2"/>
+            <Resource Reference="4B"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event50">
+            <Time Reference="Mon_G12_5"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event51">
+            <Time Reference="Mon_G12_1"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event52">
+            <Time Reference="Tues_G12_1"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="YM"/>
+          </Event>
+          <Event Reference="Event53">
+            <Time Reference="Mon_G12_4"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="KND"/>
+          </Event>
+          <Event Reference="Event54">
+            <Time Reference="Tues_G12_5"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event55">
+            <Time Reference="Mon_G12_6"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="AD"/>
+          </Event>
+          <Event Reference="Event56">
+            <Time Reference="Mon_G12_8"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="AD"/>
+          </Event>
+          <Event Reference="Event57">
+            <Time Reference="Mon_G12_3"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="KND"/>
+          </Event>
+          <Event Reference="Event58">
+            <Time Reference="Mon_G12_2"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="KND"/>
+          </Event>
+          <Event Reference="Event60">
+            <Time Reference="Tues_G12_4"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="AD"/>
+          </Event>
+          <Event Reference="Event61">
+            <Time Reference="Tues_G12_2"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="AD"/>
+          </Event>
+          <Event Reference="Event62">
+            <Time Reference="Tues_G12_6"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event64">
+            <Time Reference="Tues_G12_7"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event65">
+            <Time Reference="Tues_G12_3"/>
+            <Resource Reference="5A"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event66">
+            <Time Reference="Wed_G12_1"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event67">
+            <Time Reference="Tues_G12_8"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event68">
+            <Time Reference="Mon_G12_9"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event69">
+            <Time Reference="Mon_G12_3"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="YM"/>
+          </Event>
+          <Event Reference="Event70">
+            <Time Reference="Tues_G12_1"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="KND"/>
+          </Event>
+          <Event Reference="Event71">
+            <Time Reference="Mon_G12_2"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event72">
+            <Time Reference="Mon_G12_5"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="KND"/>
+          </Event>
+          <Event Reference="Event73">
+            <Time Reference="Tues_G12_6"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="AD"/>
+          </Event>
+          <Event Reference="Event74">
+            <Time Reference="Tues_G12_4"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="KND"/>
+          </Event>
+          <Event Reference="Event75">
+            <Time Reference="Tues_G12_2"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="KND"/>
+          </Event>
+          <Event Reference="Event77">
+            <Time Reference="Tues_G12_7"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="AD"/>
+          </Event>
+          <Event Reference="Event78">
+            <Time Reference="Wed_G12_2"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="AD"/>
+          </Event>
+          <Event Reference="Event79">
+            <Time Reference="Mon_G12_8"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event81">
+            <Time Reference="Mon_G12_4"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event82">
+            <Time Reference="Tues_G12_9"/>
+            <Resource Reference="5B"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event83">
+            <Time Reference="Mon_G12_2"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event84">
+            <Time Reference="Tues_G12_2"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event85">
+            <Time Reference="Tues_G12_7"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event86">
+            <Time Reference="Mon_G12_4"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="YM"/>
+          </Event>
+          <Event Reference="Event87">
+            <Time Reference="Mon_G12_1"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="KND"/>
+          </Event>
+          <Event Reference="Event88">
+            <Time Reference="Tues_G12_4"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="JM"/>
+          </Event>
+          <Event Reference="Event89">
+            <Time Reference="Tues_G12_1"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="NDG"/>
+          </Event>
+          <Event Reference="Event90">
+            <Time Reference="Mon_G12_3"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="AD"/>
+          </Event>
+          <Event Reference="Event91">
+            <Time Reference="Tues_G12_3"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="KND"/>
+          </Event>
+          <Event Reference="Event92">
+            <Time Reference="Tues_G12_5"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="KND"/>
+          </Event>
+          <Event Reference="Event94">
+            <Time Reference="Mon_G12_7"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="AD"/>
+          </Event>
+          <Event Reference="Event95">
+            <Time Reference="Tues_G12_8"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="AD"/>
+          </Event>
+          <Event Reference="Event96">
+            <Time Reference="Mon_G12_9"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event98">
+            <Time Reference="Tues_G12_6"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event99">
+            <Time Reference="Mon_G12_8"/>
+            <Resource Reference="5C"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event100">
+            <Time Reference="Mon_G12_7"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="SB"/>
+          </Event>
+          <Event Reference="Event101">
+            <Time Reference="Mon_G12_4"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event102">
+            <Time Reference="Tues_G12_2"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event103">
+            <Time Reference="Tues_G12_6"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="DN"/>
+          </Event>
+          <Event Reference="Event104">
+            <Time Reference="Mon_G12_9"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="SB"/>
+          </Event>
+          <Event Reference="Event105">
+            <Time Reference="Wed_G12_5"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event106">
+            <Time Reference="Mon_G12_8"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="SN"/>
+          </Event>
+          <Event Reference="Event107">
+            <Time Reference="Tues_G12_3"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="VBS"/>
+          </Event>
+          <Event Reference="Event108">
+            <Time Reference="Tues_G12_5"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="SB"/>
+          </Event>
+          <Event Reference="Event109">
+            <Time Reference="Tues_G12_4"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="SB"/>
+          </Event>
+          <Event Reference="Event111">
+            <Time Reference="Mon_G12_6"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="SB"/>
+          </Event>
+          <Event Reference="Event112">
+            <Time Reference="Tues_G12_9"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="SB"/>
+          </Event>
+          <Event Reference="Event113">
+            <Time Reference="Wed_G12_1"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event115">
+            <Time Reference="Wed_G12_6"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event116">
+            <Time Reference="Wed_G12_7"/>
+            <Resource Reference="6A"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event117">
+            <Time Reference="Tues_G12_6"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="SB"/>
+          </Event>
+          <Event Reference="Event118">
+            <Time Reference="Mon_G12_6"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event119">
+            <Time Reference="Mon_G12_1"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event120">
+            <Time Reference="Tues_G12_9"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="DN"/>
+          </Event>
+          <Event Reference="Event121">
+            <Time Reference="Mon_G12_2"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="SB"/>
+          </Event>
+          <Event Reference="Event122">
+            <Time Reference="Tues_G12_5"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event123">
+            <Time Reference="Mon_G12_3"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="KN"/>
+          </Event>
+          <Event Reference="Event124">
+            <Time Reference="Mon_G12_9"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="VBS"/>
+          </Event>
+          <Event Reference="Event125">
+            <Time Reference="Tues_G12_8"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="SB"/>
+          </Event>
+          <Event Reference="Event126">
+            <Time Reference="Tues_G12_3"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="SB"/>
+          </Event>
+          <Event Reference="Event128">
+            <Time Reference="Tues_G12_1"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="SB"/>
+          </Event>
+          <Event Reference="Event129">
+            <Time Reference="Mon_G12_5"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="SB"/>
+          </Event>
+          <Event Reference="Event130">
+            <Time Reference="Mon_G12_7"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event132">
+            <Time Reference="Tues_G12_2"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event133">
+            <Time Reference="Tues_G12_4"/>
+            <Resource Reference="6B"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event134">
+            <Time Reference="Tues_G12_9"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event135">
+            <Time Reference="Tues_G12_5"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event136">
+            <Time Reference="Tues_G12_6"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event137">
+            <Time Reference="Mon_G12_6"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="YM"/>
+          </Event>
+          <Event Reference="Event138">
+            <Time Reference="Mon_G12_7"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="YM"/>
+          </Event>
+          <Event Reference="Event139">
+            <Time Reference="Mon_G12_9"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event140">
+            <Time Reference="Mon_G12_4"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="SN"/>
+          </Event>
+          <Event Reference="Event141">
+            <Time Reference="Tues_G12_2"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="DN"/>
+          </Event>
+          <Event Reference="Event142">
+            <Time Reference="Tues_G12_3"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event143">
+            <Time Reference="Wed_G12_1"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event145">
+            <Time Reference="Tues_G12_1"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="DN"/>
+          </Event>
+          <Event Reference="Event146">
+            <Time Reference="Tues_G12_4"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="DN"/>
+          </Event>
+          <Event Reference="Event147">
+            <Time Reference="Tues_G12_7"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event149">
+            <Time Reference="Tues_G12_8"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event150">
+            <Time Reference="Mon_G12_3"/>
+            <Resource Reference="7A"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event151">
+            <Time Reference="Tues_G12_4"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event152">
+            <Time Reference="Mon_G12_8"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event153">
+            <Time Reference="Tues_G12_7"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event154">
+            <Time Reference="Mon_G12_5"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="YM"/>
+          </Event>
+          <Event Reference="Event155">
+            <Time Reference="Tues_G12_2"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="YM"/>
+          </Event>
+          <Event Reference="Event156">
+            <Time Reference="Tues_G12_1"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event157">
+            <Time Reference="Tues_G12_3"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="YM"/>
+          </Event>
+          <Event Reference="Event158">
+            <Time Reference="Wed_G12_1"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="DN"/>
+          </Event>
+          <Event Reference="Event159">
+            <Time Reference="Mon_G12_7"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event160">
+            <Time Reference="Wed_G12_2"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event162">
+            <Time Reference="Tues_G12_5"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="DN"/>
+          </Event>
+          <Event Reference="Event163">
+            <Time Reference="Tues_G12_8"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="DN"/>
+          </Event>
+          <Event Reference="Event164">
+            <Time Reference="Wed_G12_3"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event166">
+            <Time Reference="Wed_G12_4"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event167">
+            <Time Reference="Mon_G12_6"/>
+            <Resource Reference="7B"/>
+            <Resource Reference="NFM"/>
+          </Event>
+          <Event Reference="Event26a">
+            <Time Reference="Tues_G12_8"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event30a">
+            <Time Reference="Mon_G12_7"/>
+            <Resource Reference="VBS"/>
+          </Event>
+          <Event Reference="Event43a">
+            <Time Reference="Mon_G12_5"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event47a">
+            <Time Reference="Tues_G12_1"/>
+            <Resource Reference="VBS"/>
+          </Event>
+          <Event Reference="Event59a">
+            <Time Reference="Tues_G12_2"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event63a">
+            <Time Reference="Tues_G12_3"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event76a">
+            <Time Reference="Wed_G12_1"/>
+            <Resource Reference="AD"/>
+          </Event>
+          <Event Reference="Event80a">
+            <Time Reference="Tues_G12_9"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event93a">
+            <Time Reference="Tues_G12_8"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event97a">
+            <Time Reference="Wed_G12_2"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event110a">
+            <Time Reference="Mon_G12_6"/>
+            <Resource Reference="VBS"/>
+          </Event>
+          <Event Reference="Event114a">
+            <Time Reference="Wed_G12_6"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event127a">
+            <Time Reference="Tues_G12_1"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event131a">
+            <Time Reference="Mon_G12_6"/>
+            <Resource Reference="KS"/>
+          </Event>
+          <Event Reference="Event144a">
+            <Time Reference="Mon_G12_3"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event148a">
+            <Time Reference="Tues_G12_2"/>
+            <Resource Reference="VBS"/>
+          </Event>
+          <Event Reference="Event161a">
+            <Time Reference="Mon_G12_2"/>
+            <Resource Reference="SMK"/>
+          </Event>
+          <Event Reference="Event165a">
+            <Time Reference="Mon_G12_8"/>
+            <Resource Reference="VBS"/>
+          </Event>
+        </Events>
+      </Solution>
+    </SolutionGroup>
+  </SolutionGroups>
+</HighSchoolTimetableArchive>

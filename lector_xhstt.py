@@ -140,9 +140,6 @@ def _leer_restricciones(node, inst):
         return
 
     for c in constraints_node:
-        # ──────────────────────────────────────────────────────────────
-        # ¡FILTRO CRÍTICO!: Si el nodo es un comentario, lo saltamos
-        # ──────────────────────────────────────────────────────────────
         if not isinstance(c.tag, str):
             continue
 

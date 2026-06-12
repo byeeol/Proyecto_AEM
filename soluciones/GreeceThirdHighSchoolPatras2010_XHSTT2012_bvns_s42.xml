@@ -1,0 +1,927 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<HighSchoolTimetableArchive>
+  <SolutionGroups>
+    <SolutionGroup Id="solution_group">
+      <Solution Reference="GreeceThirdHighSchoolPatras2010_XHSTT2012">
+        <Events>
+          <Event Reference="84">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="C1_ARXA_GER"/>
+            <Resource Reference="C1_ARXA_ISP"/>
+            <Resource Reference="C1_ARXA_PLA"/>
+            <Resource Reference="C1_ARXA_PLB"/>
+            <Resource Reference="C2_ARXA_GAL"/>
+            <Resource Reference="C2_ARXA_ISP"/>
+            <Resource Reference="C2_ARXA_PLA"/>
+            <Resource Reference="C2_ARXA_PLB"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="90">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="C1_PROX_GER"/>
+            <Resource Reference="C1_PROX_ISP"/>
+            <Resource Reference="C1_PROX_PLA"/>
+            <Resource Reference="C1_PROX_PLB"/>
+            <Resource Reference="C2_PROX_GAL"/>
+            <Resource Reference="C2_PROX_ISP"/>
+            <Resource Reference="C2_PROX_PLA"/>
+            <Resource Reference="C2_PROX_PLB"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="175">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="C2_ARXA_GAL"/>
+            <Resource Reference="C2_PROX_GAL"/>
+            <Resource Reference="C2_GAL_PLA"/>
+            <Resource Reference="C2_GAL_PLB"/>
+            <Resource Reference="C3_ARXA_GAL"/>
+            <Resource Reference="C3_PROX_GAL"/>
+            <Resource Reference="C3_GAL_PLA"/>
+            <Resource Reference="C3_GAL_PLB"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="176">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="C2_ARXA_ISP"/>
+            <Resource Reference="C2_PROX_ISP"/>
+            <Resource Reference="C2_ISP_PLA"/>
+            <Resource Reference="C2_ISP_PLB"/>
+            <Resource Reference="C3_ARXA_ISP"/>
+            <Resource Reference="C3_PROX_ISP"/>
+            <Resource Reference="C3_ISP_PLA"/>
+            <Resource Reference="C3_ISP_PLB"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="81">
+            <Time Reference="Tu_0"/>
+            <Resource Reference="A3_ARXA_TPA"/>
+            <Resource Reference="A3_ARXA_TPB"/>
+            <Resource Reference="A4_ARXA_ISP"/>
+            <Resource Reference="A4_ARXA_ITA"/>
+            <Resource Reference="A4_ARXA_TPA"/>
+            <Resource Reference="A4_ARXA_TPB"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="82">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="A1_ARXA_TPA"/>
+            <Resource Reference="A1_ARXA_TPB"/>
+            <Resource Reference="A2_ARXA_GAL"/>
+            <Resource Reference="A2_ARXA_GER"/>
+            <Resource Reference="A2_ARXA_TPA"/>
+            <Resource Reference="A2_ARXA_TPB"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="83">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="B1_ARXA_TPA"/>
+            <Resource Reference="B1_ARXA_TPB"/>
+            <Resource Reference="B2_ARXA_ISP"/>
+            <Resource Reference="B2_ARXA_ITA"/>
+            <Resource Reference="B2_ARXA_TPA"/>
+            <Resource Reference="B2_ARXA_TPB"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="85">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="A1_PROX_TPA"/>
+            <Resource Reference="A1_PROX_TPB"/>
+            <Resource Reference="A2_PROX_GAL"/>
+            <Resource Reference="A2_PROX_GER"/>
+            <Resource Reference="A2_PROX_TPA"/>
+            <Resource Reference="A2_PROX_TPB"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="86">
+            <Time Reference="Tu_0"/>
+            <Resource Reference="A3_PROX_TPA"/>
+            <Resource Reference="A3_PROX_TPB"/>
+            <Resource Reference="A4_PROX_ISP"/>
+            <Resource Reference="A4_PROX_ITA"/>
+            <Resource Reference="A4_PROX_TPA"/>
+            <Resource Reference="A4_PROX_TPB"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="91">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="B1_PROX_TPA"/>
+            <Resource Reference="B1_PROX_TPB"/>
+            <Resource Reference="B2_PROX_ISP"/>
+            <Resource Reference="B2_PROX_ITA"/>
+            <Resource Reference="B2_PROX_TPA"/>
+            <Resource Reference="B2_PROX_TPB"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="88">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="C3_ARXA_GAL"/>
+            <Resource Reference="C3_ARXA_ISP"/>
+            <Resource Reference="C3_ARXA_PLA"/>
+            <Resource Reference="C3_ARXA_PLB"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="89">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="C3_PROX_GAL"/>
+            <Resource Reference="C3_PROX_ISP"/>
+            <Resource Reference="C3_PROX_PLA"/>
+            <Resource Reference="C3_PROX_PLB"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="130">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="A2_ARXA_TPA"/>
+            <Resource Reference="A2_PROX_TPA"/>
+            <Resource Reference="A2_GAL_TPA"/>
+            <Resource Reference="A2_GER_TPA"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="131">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="A2_ARXA_TPB"/>
+            <Resource Reference="A2_PROX_TPB"/>
+            <Resource Reference="A2_GAL_TPB"/>
+            <Resource Reference="A2_GER_TPB"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="134">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="A4_ARXA_TPA"/>
+            <Resource Reference="A4_PROX_TPA"/>
+            <Resource Reference="A4_ISP_TPA"/>
+            <Resource Reference="A4_ITA_TPA"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="135">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="A4_ARXA_TPB"/>
+            <Resource Reference="A4_PROX_TPB"/>
+            <Resource Reference="A4_ISP_TPB"/>
+            <Resource Reference="A4_ITA_TPB"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="138">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="B2_ARXA_TPA"/>
+            <Resource Reference="B2_PROX_TPA"/>
+            <Resource Reference="B2_ISP_TPA"/>
+            <Resource Reference="B2_ITA_TPA"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="139">
+            <Time Reference="Tu_0"/>
+            <Resource Reference="B2_ARXA_TPB"/>
+            <Resource Reference="B2_PROX_TPB"/>
+            <Resource Reference="B2_ISP_TPB"/>
+            <Resource Reference="B2_ITA_TPB"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="143">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="C2_ARXA_PLA"/>
+            <Resource Reference="C2_PROX_PLA"/>
+            <Resource Reference="C2_GAL_PLA"/>
+            <Resource Reference="C2_ISP_PLA"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="144">
+            <Time Reference="Mo_0"/>
+            <Resource Reference="C3_ARXA_PLA"/>
+            <Resource Reference="C3_PROX_PLA"/>
+            <Resource Reference="C3_GAL_PLA"/>
+            <Resource Reference="C3_ISP_PLA"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="145">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="C1_ARXA_PLB"/>
+            <Resource Reference="C1_PROX_PLB"/>
+            <Resource Reference="C1_GER_PLB"/>
+            <Resource Reference="C1_ISP_PLB"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="146">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="C2_ARXA_PLB"/>
+            <Resource Reference="C2_PROX_PLB"/>
+            <Resource Reference="C2_GAL_PLB"/>
+            <Resource Reference="C2_ISP_PLB"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="147">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="C3_ARXA_PLB"/>
+            <Resource Reference="C3_PROX_PLB"/>
+            <Resource Reference="C3_GAL_PLB"/>
+            <Resource Reference="C3_ISP_PLB"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="155">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="A2_ARXA_GER"/>
+            <Resource Reference="A2_PROX_GER"/>
+            <Resource Reference="A2_GER_TPA"/>
+            <Resource Reference="A2_GER_TPB"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="156">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="A2_ARXA_GAL"/>
+            <Resource Reference="A2_PROX_GAL"/>
+            <Resource Reference="A2_GAL_TPA"/>
+            <Resource Reference="A2_GAL_TPB"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="157">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="A4_ARXA_ISP"/>
+            <Resource Reference="A4_PROX_ISP"/>
+            <Resource Reference="A4_ISP_TPA"/>
+            <Resource Reference="A4_ISP_TPB"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="158">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="A4_ARXA_ITA"/>
+            <Resource Reference="A4_PROX_ITA"/>
+            <Resource Reference="A4_ITA_TPA"/>
+            <Resource Reference="A4_ITA_TPB"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="161">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="A2_ARXA_TPA"/>
+            <Resource Reference="A2_PROX_TPA"/>
+            <Resource Reference="A2_GAL_TPA"/>
+            <Resource Reference="A2_GER_TPA"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="162">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="A2_ARXA_TPB"/>
+            <Resource Reference="A2_PROX_TPB"/>
+            <Resource Reference="A2_GAL_TPB"/>
+            <Resource Reference="A2_GER_TPB"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="165">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="A4_ARXA_TPA"/>
+            <Resource Reference="A4_PROX_TPA"/>
+            <Resource Reference="A4_ISP_TPA"/>
+            <Resource Reference="A4_ITA_TPA"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="166">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="A4_ARXA_TPB"/>
+            <Resource Reference="A4_PROX_TPB"/>
+            <Resource Reference="A4_ISP_TPB"/>
+            <Resource Reference="A4_ITA_TPB"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="167">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="C1_ARXA_PLA"/>
+            <Resource Reference="C1_PROX_PLA"/>
+            <Resource Reference="C1_GER_PLA"/>
+            <Resource Reference="C1_ISP_PLA"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="170">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="B2_ARXA_TPA"/>
+            <Resource Reference="B2_PROX_TPA"/>
+            <Resource Reference="B2_ISP_TPA"/>
+            <Resource Reference="B2_ITA_TPA"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="171">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="B2_ARXA_TPB"/>
+            <Resource Reference="B2_PROX_TPB"/>
+            <Resource Reference="B2_ISP_TPB"/>
+            <Resource Reference="B2_ITA_TPB"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="173">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="B2_ARXA_ISP"/>
+            <Resource Reference="B2_PROX_ISP"/>
+            <Resource Reference="B2_ISP_TPA"/>
+            <Resource Reference="B2_ISP_TPB"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="174">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="B2_ARXA_ITA"/>
+            <Resource Reference="B2_PROX_ITA"/>
+            <Resource Reference="B2_ITA_TPA"/>
+            <Resource Reference="B2_ITA_TPB"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="177">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="C1_ARXA_GER"/>
+            <Resource Reference="C1_PROX_GER"/>
+            <Resource Reference="C1_GER_PLA"/>
+            <Resource Reference="C1_GER_PLB"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="178">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="C1_ARXA_ISP"/>
+            <Resource Reference="C1_PROX_ISP"/>
+            <Resource Reference="C1_ISP_PLA"/>
+            <Resource Reference="C1_ISP_PLB"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="128">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="A1_ARXA_TPA"/>
+            <Resource Reference="A1_PROX_TPA"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="129">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="A1_ARXA_TPB"/>
+            <Resource Reference="A1_PROX_TPB"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="132">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="A3_ARXA_TPA"/>
+            <Resource Reference="A3_PROX_TPA"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="133">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="A3_ARXA_TPB"/>
+            <Resource Reference="A3_PROX_TPB"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="136">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="B1_ARXA_TPA"/>
+            <Resource Reference="B1_PROX_TPA"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="137">
+            <Time Reference="Mo_0"/>
+            <Resource Reference="B1_ARXA_TPB"/>
+            <Resource Reference="B1_PROX_TPB"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="159">
+            <Time Reference="Tu_0"/>
+            <Resource Reference="A1_ARXA_TPA"/>
+            <Resource Reference="A1_PROX_TPA"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="160">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="A1_ARXA_TPB"/>
+            <Resource Reference="A1_PROX_TPB"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="163">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="A3_ARXA_TPA"/>
+            <Resource Reference="A3_PROX_TPA"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="164">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="A3_ARXA_TPB"/>
+            <Resource Reference="A3_PROX_TPB"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="168">
+            <Time Reference="Mo_0"/>
+            <Resource Reference="B1_ARXA_TPA"/>
+            <Resource Reference="B1_PROX_TPA"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="169">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="B1_ARXA_TPB"/>
+            <Resource Reference="B1_PROX_TPB"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="1">
+            <Time Reference="Fr_2"/>
+            <Resource Reference="T0"/>
+          </Event>
+          <Event Reference="2">
+            <Time Reference="Fr_1"/>
+            <Resource Reference="T0"/>
+          </Event>
+          <Event Reference="3">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="T1"/>
+          </Event>
+          <Event Reference="4">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="T1"/>
+          </Event>
+          <Event Reference="5">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="T1"/>
+          </Event>
+          <Event Reference="6">
+            <Time Reference="We_0"/>
+            <Resource Reference="T2"/>
+          </Event>
+          <Event Reference="7">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="T2"/>
+          </Event>
+          <Event Reference="8">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="T2"/>
+          </Event>
+          <Event Reference="9">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="T2"/>
+          </Event>
+          <Event Reference="10">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="T2"/>
+          </Event>
+          <Event Reference="11">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="T2"/>
+          </Event>
+          <Event Reference="12">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="T3"/>
+          </Event>
+          <Event Reference="13">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="T3"/>
+          </Event>
+          <Event Reference="14">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="T3"/>
+          </Event>
+          <Event Reference="15">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="T3"/>
+          </Event>
+          <Event Reference="16">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="T3"/>
+          </Event>
+          <Event Reference="17">
+            <Time Reference="Tu_0"/>
+            <Resource Reference="T3"/>
+          </Event>
+          <Event Reference="18">
+            <Time Reference="Tu_0"/>
+            <Resource Reference="T4"/>
+          </Event>
+          <Event Reference="19">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="T4"/>
+          </Event>
+          <Event Reference="20">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="T4"/>
+          </Event>
+          <Event Reference="21">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="T4"/>
+          </Event>
+          <Event Reference="22">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="T4"/>
+          </Event>
+          <Event Reference="23">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="T4"/>
+          </Event>
+          <Event Reference="24">
+            <Time Reference="We_2"/>
+            <Resource Reference="T5"/>
+          </Event>
+          <Event Reference="25">
+            <Time Reference="We_0"/>
+            <Resource Reference="T5"/>
+          </Event>
+          <Event Reference="26">
+            <Time Reference="We_1"/>
+            <Resource Reference="T5"/>
+          </Event>
+          <Event Reference="27">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="T5"/>
+          </Event>
+          <Event Reference="28">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="T5"/>
+          </Event>
+          <Event Reference="29">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="T5"/>
+          </Event>
+          <Event Reference="30">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="T5"/>
+          </Event>
+          <Event Reference="31">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="T6"/>
+          </Event>
+          <Event Reference="32">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="T6"/>
+          </Event>
+          <Event Reference="33">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="T6"/>
+          </Event>
+          <Event Reference="34">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="T6"/>
+          </Event>
+          <Event Reference="35">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="T6"/>
+          </Event>
+          <Event Reference="36">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="T6"/>
+          </Event>
+          <Event Reference="37">
+            <Time Reference="We_0"/>
+            <Resource Reference="T6"/>
+          </Event>
+          <Event Reference="38">
+            <Time Reference="Tu_0"/>
+            <Resource Reference="T7"/>
+          </Event>
+          <Event Reference="39">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="T7"/>
+          </Event>
+          <Event Reference="40">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="T7"/>
+          </Event>
+          <Event Reference="41">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="T7"/>
+          </Event>
+          <Event Reference="42">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="T7"/>
+          </Event>
+          <Event Reference="43">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="T7"/>
+          </Event>
+          <Event Reference="44">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="T7"/>
+          </Event>
+          <Event Reference="45">
+            <Time Reference="We_5"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="46">
+            <Time Reference="We_2"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="47">
+            <Time Reference="We_4"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="48">
+            <Time Reference="We_1"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="49">
+            <Time Reference="We_3"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="50">
+            <Time Reference="We_6"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="51">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="T9"/>
+          </Event>
+          <Event Reference="52">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="53">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="54">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="55">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="56">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="57">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="58">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="59">
+            <Time Reference="Mo_0"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="60">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="61">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="62">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="63">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="64">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="65">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="66">
+            <Time Reference="Tu_0"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="67">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="68">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="69">
+            <Time Reference="We_4"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="70">
+            <Time Reference="We_2"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="71">
+            <Time Reference="We_6"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="72">
+            <Time Reference="We_3"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="73">
+            <Time Reference="We_5"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="74">
+            <Time Reference="We_2"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="75">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="76">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="77">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="78">
+            <Time Reference="We_1"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="79">
+            <Time Reference="We_0"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="80">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="87">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="92">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="93">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="94">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="95">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="96">
+            <Time Reference="Tu_0"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="97">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="98">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="99">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="100">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="101">
+            <Time Reference="We_2"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="102">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="103">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="104">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="105">
+            <Time Reference="We_0"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="106">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="107">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="108">
+            <Time Reference="We_3"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="109">
+            <Time Reference="We_1"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="110">
+            <Time Reference="Tu_0"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="111">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="112">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="113">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="114">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="115">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="116">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="117">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="118">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="119">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="120">
+            <Time Reference="We_0"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="121">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="122">
+            <Time Reference="We_4"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="123">
+            <Time Reference="We_1"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="124">
+            <Time Reference="We_3"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="125">
+            <Time Reference="We_2"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="126">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="127">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="140">
+            <Time Reference="We_0"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="141">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="142">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="148">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="149">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="150">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="151">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="152">
+            <Time Reference="Tu_0"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="153">
+            <Time Reference="Mo_0"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="154">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="172">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="T16"/>
+          </Event>
+        </Events>
+      </Solution>
+    </SolutionGroup>
+  </SolutionGroups>
+</HighSchoolTimetableArchive>

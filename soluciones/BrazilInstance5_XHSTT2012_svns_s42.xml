@@ -1,0 +1,606 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<HighSchoolTimetableArchive>
+  <SolutionGroups>
+    <SolutionGroup Id="solution_group">
+      <Solution Reference="BrazilInstance5_XHSTT2012">
+        <Events>
+          <Event Reference="T1-S1">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="S1"/>
+            <Resource Reference="T1"/>
+          </Event>
+          <Event Reference="T1-S2">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="S2"/>
+            <Resource Reference="T1"/>
+          </Event>
+          <Event Reference="T1-S3">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="S3"/>
+            <Resource Reference="T1"/>
+          </Event>
+          <Event Reference="T2-S4">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="S4"/>
+            <Resource Reference="T2"/>
+          </Event>
+          <Event Reference="T2-S5">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="S5"/>
+            <Resource Reference="T2"/>
+          </Event>
+          <Event Reference="T2-S6">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="S6"/>
+            <Resource Reference="T2"/>
+          </Event>
+          <Event Reference="T2-S7">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="S7"/>
+            <Resource Reference="T2"/>
+          </Event>
+          <Event Reference="T2-S8">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="S8"/>
+            <Resource Reference="T2"/>
+          </Event>
+          <Event Reference="T2-S9">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="S9"/>
+            <Resource Reference="T2"/>
+          </Event>
+          <Event Reference="T2-S10">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="S10"/>
+            <Resource Reference="T2"/>
+          </Event>
+          <Event Reference="T2-S11">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="S11"/>
+            <Resource Reference="T2"/>
+          </Event>
+          <Event Reference="T3-S12">
+            <Time Reference="We_3"/>
+            <Resource Reference="S12"/>
+            <Resource Reference="T3"/>
+          </Event>
+          <Event Reference="T4-S13">
+            <Time Reference="We_1"/>
+            <Resource Reference="S13"/>
+            <Resource Reference="T4"/>
+          </Event>
+          <Event Reference="T5-S12">
+            <Time Reference="We_1"/>
+            <Resource Reference="S12"/>
+            <Resource Reference="T5"/>
+          </Event>
+          <Event Reference="T6-S1">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="S1"/>
+            <Resource Reference="T6"/>
+          </Event>
+          <Event Reference="T6-S2">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="S2"/>
+            <Resource Reference="T6"/>
+          </Event>
+          <Event Reference="T6-S3">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="S3"/>
+            <Resource Reference="T6"/>
+          </Event>
+          <Event Reference="T7-S4">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="S4"/>
+            <Resource Reference="T7"/>
+          </Event>
+          <Event Reference="T7-S5">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="S5"/>
+            <Resource Reference="T7"/>
+          </Event>
+          <Event Reference="T7-S6">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="S6"/>
+            <Resource Reference="T7"/>
+          </Event>
+          <Event Reference="T7-S7">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="S7"/>
+            <Resource Reference="T7"/>
+          </Event>
+          <Event Reference="T7-S8">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="S8"/>
+            <Resource Reference="T7"/>
+          </Event>
+          <Event Reference="T8-S4">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="S4"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="T8-S5">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="S5"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="T8-S6">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="S6"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="T8-S7">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="S7"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="T8-S8">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="S8"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="T8-S9">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="S9"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="T8-S10">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="S10"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="T8-S11">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="S11"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="T8-S12">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="S12"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="T8-S13">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="S13"/>
+            <Resource Reference="T8"/>
+          </Event>
+          <Event Reference="T9-S11">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="S11"/>
+            <Resource Reference="T9"/>
+          </Event>
+          <Event Reference="T10-S1">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="S1"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="T10-S2">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="S2"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="T10-S3">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="S3"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="T10-S4">
+            <Time Reference="We_1"/>
+            <Resource Reference="S4"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="T10-S5">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="S5"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="T10-S6">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="S6"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="T10-S7">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="S7"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="T10-S8">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="S8"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="T10-S9">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="S9"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="T10-S10">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="S10"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="T10-S12">
+            <Time Reference="We_2"/>
+            <Resource Reference="S12"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="T10-S13">
+            <Time Reference="We_3"/>
+            <Resource Reference="S13"/>
+            <Resource Reference="T10"/>
+          </Event>
+          <Event Reference="T11-S11">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="S11"/>
+            <Resource Reference="T11"/>
+          </Event>
+          <Event Reference="T12-S13">
+            <Time Reference="We_4"/>
+            <Resource Reference="S13"/>
+            <Resource Reference="T12"/>
+          </Event>
+          <Event Reference="T13-S1">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="S1"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="T13-S2">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="S2"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="T13-S3">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="S3"/>
+            <Resource Reference="T13"/>
+          </Event>
+          <Event Reference="T14-S4">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="S4"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="T14-S5">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="S5"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="T14-S6">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="S6"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="T14-S7">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="S7"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="T14-S8">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="S8"/>
+            <Resource Reference="T14"/>
+          </Event>
+          <Event Reference="T15-S9">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="S9"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="T15-S10">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="S10"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="T15-S11">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="S11"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="T15-S12">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="S12"/>
+            <Resource Reference="T15"/>
+          </Event>
+          <Event Reference="T16-S1">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="S1"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="T16-S2">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="S2"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="T16-S3">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="S3"/>
+            <Resource Reference="T16"/>
+          </Event>
+          <Event Reference="T17-S1">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="S1"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="T17-S2">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="S2"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="T17-S3">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="S3"/>
+            <Resource Reference="T17"/>
+          </Event>
+          <Event Reference="T18-S1">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="S1"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="T18-S2">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="S2"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="T18-S3">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="S3"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="T18-S4">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="S4"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="T18-S5">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="S5"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="T18-S8">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="S8"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="T18-S10">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="S10"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="T18-S11">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="S11"/>
+            <Resource Reference="T18"/>
+          </Event>
+          <Event Reference="T19-S1">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="S1"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="T19-S2">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="S2"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="T19-S3">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="S3"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="T19-S6">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="S6"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="T19-S7">
+            <Time Reference="We_1"/>
+            <Resource Reference="S7"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="T19-S9">
+            <Time Reference="We_2"/>
+            <Resource Reference="S9"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="T19-S12">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="S12"/>
+            <Resource Reference="T19"/>
+          </Event>
+          <Event Reference="T20-S8">
+            <Time Reference="We_1"/>
+            <Resource Reference="S8"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="T20-S10">
+            <Time Reference="We_2"/>
+            <Resource Reference="S10"/>
+            <Resource Reference="T20"/>
+          </Event>
+          <Event Reference="T21-S9">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="S9"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="T21-S11">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="S11"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="T21-S12">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="S12"/>
+            <Resource Reference="T21"/>
+          </Event>
+          <Event Reference="T22-S4">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="S4"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="T22-S5">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="S5"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="T22-S6">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="S6"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="T22-S7">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="S7"/>
+            <Resource Reference="T22"/>
+          </Event>
+          <Event Reference="T23-S4">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="S4"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="T23-S5">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="S5"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="T23-S6">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="S6"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="T23-S7">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="S7"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="T23-S11">
+            <Time Reference="We_1"/>
+            <Resource Reference="S11"/>
+            <Resource Reference="T23"/>
+          </Event>
+          <Event Reference="T24-S8">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="S8"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="T24-S9">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="S9"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="T24-S10">
+            <Time Reference="We_1"/>
+            <Resource Reference="S10"/>
+            <Resource Reference="T24"/>
+          </Event>
+          <Event Reference="T25-S4">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="S4"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="T25-S5">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="S5"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="T25-S6">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="S6"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="T25-S7">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="S7"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="T25-S8">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="S8"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="T25-S9">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="S9"/>
+            <Resource Reference="T25"/>
+          </Event>
+          <Event Reference="T26-S10">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="S10"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="T26-S11">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="S11"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="T26-S12">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="S12"/>
+            <Resource Reference="T26"/>
+          </Event>
+          <Event Reference="T27-S4">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="S4"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="T27-S10">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="S10"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="T27-S11">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="S11"/>
+            <Resource Reference="T27"/>
+          </Event>
+          <Event Reference="T28-S5">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="S5"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="T28-S6">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="S6"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="T28-S7">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="S7"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="T28-S8">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="S8"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="T28-S9">
+            <Time Reference="We_1"/>
+            <Resource Reference="S9"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="T28-S12">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="S12"/>
+            <Resource Reference="T28"/>
+          </Event>
+          <Event Reference="T29-S13">
+            <Time Reference="We_2"/>
+            <Resource Reference="S13"/>
+            <Resource Reference="T29"/>
+          </Event>
+          <Event Reference="T30-S12">
+            <Time Reference="We_4"/>
+            <Resource Reference="S12"/>
+            <Resource Reference="T30"/>
+          </Event>
+          <Event Reference="T30-S13">
+            <Time Reference="We_5"/>
+            <Resource Reference="S13"/>
+            <Resource Reference="T30"/>
+          </Event>
+          <Event Reference="T31-S12">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="S12"/>
+            <Resource Reference="T31"/>
+          </Event>
+        </Events>
+      </Solution>
+    </SolutionGroup>
+  </SolutionGroups>
+</HighSchoolTimetableArchive>

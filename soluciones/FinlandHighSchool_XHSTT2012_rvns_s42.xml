@@ -1,0 +1,1043 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<HighSchoolTimetableArchive>
+  <SolutionGroups>
+    <SolutionGroup Id="solution_group">
+      <Solution Reference="FinlandHighSchool_XHSTT2012">
+        <Events>
+          <Event Reference="Event_C001_1">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="ARO"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C001_2">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="ARO"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C001_3">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="ARO"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C002_1">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="BLO"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C002_2">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="BLO"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C003_1">
+            <Time Reference="Mo_7"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="BLO"/>
+            <Resource Reference="R213"/>
+          </Event>
+          <Event Reference="Event_C003_2">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="BLO"/>
+            <Resource Reference="R213"/>
+          </Event>
+          <Event Reference="Event_C003_3">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="BLO"/>
+            <Resource Reference="R213"/>
+          </Event>
+          <Event Reference="Event_C004_1">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="BLO"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C004_2">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="BLO"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C004_3">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="BLO"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C005_1">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="BLO"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C005_2">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="BLO"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C006_1">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="HAH"/>
+            <Resource Reference="R213"/>
+          </Event>
+          <Event Reference="Event_C006_2">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="HAH"/>
+            <Resource Reference="R213"/>
+          </Event>
+          <Event Reference="Event_C006_3">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="HAH"/>
+            <Resource Reference="R213"/>
+          </Event>
+          <Event Reference="Event_C007_1">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="HAH"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C007_2">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="HAH"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C007_3">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="HAH"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C008_1">
+            <Time Reference="Mo_7"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="HAH"/>
+            <Resource Reference="R211"/>
+          </Event>
+          <Event Reference="Event_C008_2">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="HAH"/>
+            <Resource Reference="R211"/>
+          </Event>
+          <Event Reference="Event_C008_3">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="HAH"/>
+            <Resource Reference="R211"/>
+          </Event>
+          <Event Reference="Event_C009_1">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="HAH"/>
+            <Resource Reference="R213"/>
+          </Event>
+          <Event Reference="Event_C009_2">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="HAH"/>
+            <Resource Reference="R213"/>
+          </Event>
+          <Event Reference="Event_C009_3">
+            <Time Reference="Tu_7"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="HAH"/>
+            <Resource Reference="R213"/>
+          </Event>
+          <Event Reference="Event_C010_1">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="HAN"/>
+            <Resource Reference="R302"/>
+          </Event>
+          <Event Reference="Event_C010_2">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="HAN"/>
+            <Resource Reference="R302"/>
+          </Event>
+          <Event Reference="Event_C010_3">
+            <Time Reference="Mo_7"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="HAN"/>
+            <Resource Reference="R302"/>
+          </Event>
+          <Event Reference="Event_C011_1">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="HAN"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C011_2">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="HAN"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C011_3">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="HAN"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C012_1">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="HAN"/>
+            <Resource Reference="R302"/>
+          </Event>
+          <Event Reference="Event_C012_2">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="HAN"/>
+            <Resource Reference="R302"/>
+          </Event>
+          <Event Reference="Event_C012_3">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="HAN"/>
+            <Resource Reference="R302"/>
+          </Event>
+          <Event Reference="Event_C013_1">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="SG"/>
+            <Resource Reference="HAN"/>
+            <Resource Reference="R302"/>
+          </Event>
+          <Event Reference="Event_C013_2">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="SG"/>
+            <Resource Reference="HAN"/>
+            <Resource Reference="R302"/>
+          </Event>
+          <Event Reference="Event_C014_1">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="HED"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C014_2">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="HED"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C014_3">
+            <Time Reference="Mo_7"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="HED"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C015_1">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="HED"/>
+            <Resource Reference="R213"/>
+          </Event>
+          <Event Reference="Event_C015_2">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="HED"/>
+            <Resource Reference="R213"/>
+          </Event>
+          <Event Reference="Event_C015_3">
+            <Time Reference="We_1"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="HED"/>
+            <Resource Reference="R213"/>
+          </Event>
+          <Event Reference="Event_C016_1">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="HED"/>
+            <Resource Reference="R211"/>
+          </Event>
+          <Event Reference="Event_C016_2">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="HED"/>
+            <Resource Reference="R211"/>
+          </Event>
+          <Event Reference="Event_C016_3">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="HED"/>
+            <Resource Reference="R211"/>
+          </Event>
+          <Event Reference="Event_C017_1">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="HED"/>
+            <Resource Reference="R211"/>
+          </Event>
+          <Event Reference="Event_C017_2">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="HED"/>
+            <Resource Reference="R211"/>
+          </Event>
+          <Event Reference="Event_C017_3">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="HED"/>
+            <Resource Reference="R211"/>
+          </Event>
+          <Event Reference="Event_C018_1">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="SG"/>
+            <Resource Reference="HIL"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C018_2">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="SG"/>
+            <Resource Reference="HIL"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C018_3">
+            <Time Reference="Mo_7"/>
+            <Resource Reference="SG"/>
+            <Resource Reference="HIL"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C019_1">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="HIL"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C019_2">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="HIL"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C019_3">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="HIL"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C020_1">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="HIL"/>
+            <Resource Reference="R302"/>
+          </Event>
+          <Event Reference="Event_C020_2">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="HIL"/>
+            <Resource Reference="R302"/>
+          </Event>
+          <Event Reference="Event_C020_3">
+            <Time Reference="Tu_7"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="HIL"/>
+            <Resource Reference="R302"/>
+          </Event>
+          <Event Reference="Event_C021_1">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="HIL"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C021_2">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="HIL"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C022_1">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="HIL"/>
+            <Resource Reference="R302"/>
+          </Event>
+          <Event Reference="Event_C022_2">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="HIL"/>
+            <Resource Reference="R302"/>
+          </Event>
+          <Event Reference="Event_C022_3">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="HIL"/>
+            <Resource Reference="R302"/>
+          </Event>
+          <Event Reference="Event_C023_1">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="IHA"/>
+            <Resource Reference="R181"/>
+          </Event>
+          <Event Reference="Event_C023_2">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="IHA"/>
+            <Resource Reference="R181"/>
+          </Event>
+          <Event Reference="Event_C023_3">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="IHA"/>
+            <Resource Reference="R181"/>
+          </Event>
+          <Event Reference="Event_C024_1">
+            <Time Reference="Mo_7"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="IHA"/>
+            <Resource Reference="R181"/>
+          </Event>
+          <Event Reference="Event_C024_2">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="IHA"/>
+            <Resource Reference="R181"/>
+          </Event>
+          <Event Reference="Event_C024_3">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="IHA"/>
+            <Resource Reference="R181"/>
+          </Event>
+          <Event Reference="Event_C025_1">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="SG"/>
+            <Resource Reference="IHA"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C025_2">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="SG"/>
+            <Resource Reference="IHA"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C026_1">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="KHK"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C026_2">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="KHK"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C026_3">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="KHK"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C027_1">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="KHK"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C027_2">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="KHK"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C027_3">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="KHK"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C028_1">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="KHK"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C028_2">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="KHK"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C029_1">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="KHK"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C029_2">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="KHK"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C029_3">
+            <Time Reference="Tu_7"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="KHK"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C030_1">
+            <Time Reference="We_1"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="KHK"/>
+            <Resource Reference="R227"/>
+          </Event>
+          <Event Reference="Event_C030_2">
+            <Time Reference="We_2"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="KHK"/>
+            <Resource Reference="R227"/>
+          </Event>
+          <Event Reference="Event_C030_3">
+            <Time Reference="We_3"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="KHK"/>
+            <Resource Reference="R227"/>
+          </Event>
+          <Event Reference="Event_C031_1">
+            <Time Reference="Mo_7"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="LES"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C031_2">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="LES"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C031_3">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="LES"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C032_1">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="LES"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C032_2">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="LES"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C032_3">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="LES"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C033_1">
+            <Time Reference="We_1"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="MAL"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C033_2">
+            <Time Reference="We_2"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="MAL"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C033_3">
+            <Time Reference="We_3"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="MAL"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C034_1">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="MAL"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C034_2">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="MAL"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C034_3">
+            <Time Reference="Tu_7"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="MAL"/>
+            <Resource Reference="R205"/>
+          </Event>
+          <Event Reference="Event_C035_1">
+            <Time Reference="Tu_7"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="MIK"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C035_2">
+            <Time Reference="We_1"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="MIK"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C035_3">
+            <Time Reference="We_2"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="MIK"/>
+            <Resource Reference="R232"/>
+          </Event>
+          <Event Reference="Event_C036_1">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="MIK"/>
+            <Resource Reference="R227"/>
+          </Event>
+          <Event Reference="Event_C036_2">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="MIK"/>
+            <Resource Reference="R227"/>
+          </Event>
+          <Event Reference="Event_C036_3">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="MIK"/>
+            <Resource Reference="R227"/>
+          </Event>
+          <Event Reference="Event_C037_1">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="SG"/>
+            <Resource Reference="MIK"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C037_2">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="SG"/>
+            <Resource Reference="MIK"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C038_1">
+            <Time Reference="Mo_7"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="MIK"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C038_2">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="MIK"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C039_1">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="MIK"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C039_2">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="MIK"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C039_3">
+            <Time Reference="Mo_1"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="MIK"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C040_1">
+            <Time Reference="We_1"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="MIV"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C040_2">
+            <Time Reference="We_2"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="MIV"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C040_3">
+            <Time Reference="We_3"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="MIV"/>
+            <Resource Reference="R206"/>
+          </Event>
+          <Event Reference="Event_C041_1">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="MIV"/>
+            <Resource Reference="R227"/>
+          </Event>
+          <Event Reference="Event_C041_2">
+            <Time Reference="Tu_2"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="MIV"/>
+            <Resource Reference="R227"/>
+          </Event>
+          <Event Reference="Event_C042_1">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="MIV"/>
+            <Resource Reference="R227"/>
+          </Event>
+          <Event Reference="Event_C042_2">
+            <Time Reference="Mo_7"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="MIV"/>
+            <Resource Reference="R227"/>
+          </Event>
+          <Event Reference="Event_C042_3">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="MIV"/>
+            <Resource Reference="R227"/>
+          </Event>
+          <Event Reference="Event_C043_1">
+            <Time Reference="We_4"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="MIV"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C043_2">
+            <Time Reference="We_5"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="MIV"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C043_3">
+            <Time Reference="We_6"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="MIV"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C044_1">
+            <Time Reference="We_2"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="MTH"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C044_2">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="MTH"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C044_3">
+            <Time Reference="Tu_7"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="MTH"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C045_1">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="MTH"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C045_2">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="MTH"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C046_1">
+            <Time Reference="We_1"/>
+            <Resource Reference="SG"/>
+            <Resource Reference="MTH"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C046_2">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="SG"/>
+            <Resource Reference="MTH"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C047_1">
+            <Time Reference="Mo_3"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="NII"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C047_2">
+            <Time Reference="Mo_2"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="NII"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C047_3">
+            <Time Reference="Mo_5"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="NII"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C048_1">
+            <Time Reference="Mo_4"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="NII"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C048_2">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="NII"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C048_3">
+            <Time Reference="Tu_1"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="NII"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C049_1">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="NII"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C049_2">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="NII"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C049_3">
+            <Time Reference="Tu_7"/>
+            <Resource Reference="SX"/>
+            <Resource Reference="NII"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C050_1">
+            <Time Reference="We_5"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="NII"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C050_2">
+            <Time Reference="We_3"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="NII"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C050_3">
+            <Time Reference="We_4"/>
+            <Resource Reference="SA"/>
+            <Resource Reference="NII"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C051_1">
+            <Time Reference="Mo_6"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="RAP"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C051_2">
+            <Time Reference="We_6"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="RAP"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C051_3">
+            <Time Reference="We_5"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="RAP"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C052_1">
+            <Time Reference="Mo_7"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="RAP"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C052_2">
+            <Time Reference="Tu_3"/>
+            <Resource Reference="SC"/>
+            <Resource Reference="RAP"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C053_1">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="RAP"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C053_2">
+            <Time Reference="Tu_4"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="RAP"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C054_1">
+            <Time Reference="Tu_7"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="RAP"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C054_2">
+            <Time Reference="We_4"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="RAP"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C054_3">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="RAP"/>
+            <Resource Reference="R210"/>
+          </Event>
+          <Event Reference="Event_C055_1">
+            <Time Reference="Tu_7"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="SOL"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C055_2">
+            <Time Reference="We_1"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="SOL"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C055_3">
+            <Time Reference="We_2"/>
+            <Resource Reference="SF"/>
+            <Resource Reference="SOL"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C056_1">
+            <Time Reference="Tu_5"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="SOL"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C056_2">
+            <Time Reference="We_6"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="SOL"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C056_3">
+            <Time Reference="We_7"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="SOL"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C057_1">
+            <Time Reference="We_3"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="SOL"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C057_2">
+            <Time Reference="We_4"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="SOL"/>
+            <Resource Reference="R207"/>
+          </Event>
+          <Event Reference="Event_C058_1">
+            <Time Reference="Th_1"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="SOL"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C058_2">
+            <Time Reference="Th_2"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="SOL"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C058_3">
+            <Time Reference="Th_3"/>
+            <Resource Reference="SB"/>
+            <Resource Reference="SOL"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C059_1">
+            <Time Reference="Th_4"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="SOL"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C059_2">
+            <Time Reference="Th_5"/>
+            <Resource Reference="SE"/>
+            <Resource Reference="SOL"/>
+            <Resource Reference="R212"/>
+          </Event>
+          <Event Reference="Event_C060_1">
+            <Time Reference="Tu_6"/>
+            <Resource Reference="SG"/>
+            <Resource Reference="TOK"/>
+            <Resource Reference="R227"/>
+          </Event>
+          <Event Reference="Event_C060_2">
+            <Time Reference="Tu_7"/>
+            <Resource Reference="SG"/>
+            <Resource Reference="TOK"/>
+            <Resource Reference="R227"/>
+          </Event>
+          <Event Reference="Event_C061_1">
+            <Time Reference="We_3"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="TOK"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C061_2">
+            <Time Reference="We_1"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="TOK"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C061_3">
+            <Time Reference="We_2"/>
+            <Resource Reference="SH"/>
+            <Resource Reference="TOK"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C062_1">
+            <Time Reference="We_7"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="TOK"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C062_2">
+            <Time Reference="Th_1"/>
+            <Resource Reference="SI"/>
+            <Resource Reference="TOK"/>
+            <Resource Reference="R204"/>
+          </Event>
+          <Event Reference="Event_C063_1">
+            <Time Reference="We_1"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="VAM"/>
+            <Resource Reference="R235"/>
+          </Event>
+          <Event Reference="Event_C063_2">
+            <Time Reference="We_2"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="VAM"/>
+            <Resource Reference="R235"/>
+          </Event>
+          <Event Reference="Event_C063_3">
+            <Time Reference="We_3"/>
+            <Resource Reference="SD"/>
+            <Resource Reference="VAM"/>
+            <Resource Reference="R235"/>
+          </Event>
+        </Events>
+      </Solution>
+    </SolutionGroup>
+  </SolutionGroups>
+</HighSchoolTimetableArchive>
